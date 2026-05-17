@@ -1,0 +1,16 @@
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\bin\Debug\net10.0-windows\8.7 p.398.exe
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\bin\Debug\net10.0-windows\8.7 p.398.deps.json
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\bin\Debug\net10.0-windows\8.7 p.398.runtimeconfig.json
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\bin\Debug\net10.0-windows\8.7 p.398.dll
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\bin\Debug\net10.0-windows\8.7 p.398.pdb
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\obj\Debug\net10.0-windows\_8._7_p._398.Form1.resources
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\obj\Debug\net10.0-windows\8.7 p.398.csproj.GenerateResource.cache
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\obj\Debug\net10.0-windows\8.7 p.398.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\obj\Debug\net10.0-windows\8.7 p.398.AssemblyInfoInputs.cache
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\obj\Debug\net10.0-windows\8.7 p.398.AssemblyInfo.cs
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\obj\Debug\net10.0-windows\8.7 p.398.csproj.CoreCompileInputs.cache
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\obj\Debug\net10.0-windows\8.7 p.398.dll
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\obj\Debug\net10.0-windows\refint\8.7 p.398.dll
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\obj\Debug\net10.0-windows\8.7 p.398.pdb
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\obj\Debug\net10.0-windows\8.7 p.398.genruntimeconfig.cache
+C:\Users\jimin\source\repos\8.7 p.398\8.7 p.398\obj\Debug\net10.0-windows\ref\8.7 p.398.dll
